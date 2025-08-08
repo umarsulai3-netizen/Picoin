@@ -1,0 +1,77 @@
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Picoin - Tap Miner Game</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f5f5f5;
+      margin-top: 50px;
+    }
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    #coin {
+      font-size: 40px;
+      margin: 20px;
+    }
+    button {
+      padding: 20px 40px;
+      font-size: 24px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #tapBtn {
+      background-color: #4CAF50;
+      color: white;
+    }
+    #upgradeBtn {
+      background-color: #2196F3;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>⛏️ Picoin Tap Miner</h1>
+  <div id="coin">Coins: 0</div>
+  <button id="tapBtn">Tap to Mine</button><br />
+  <button id="upgradeBtn">Upgrade Power (10 coins)</button>
+
+  <script>
+    let coins = 0;
+    let power = 1;
+
+    const coinDisplay = document.getElementById('coin');
+    const tapBtn = document.getElementById('tapBtn');
+    const upgradeBtn = document.getElementById('upgradeBtn');
+
+    tapBtn.onclick = () => {
+      coins += power;
+      updateDisplay();
+    };
+[8/8, 07:17] ChatGPT: upgradeBtn.onclick = () => {
+      if (coins >= 10) {
+        coins -= 10;
+        power++;
+        updateDisplay();
+      } else {
+        alert("Not enough coins!");
+      }
+    };
+
+    function updateDisplay() {
+      coinDisplay.textContent = `Coins: ${coins}`;
+    }
+  </script>
+</body>
+</html>
+```
+
+---
